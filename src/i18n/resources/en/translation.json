@@ -1,0 +1,94 @@
+{
+  "common": {
+    "approve": "Approve",
+    "decline": "Decline"
+  },
+  "tabs": {
+    "home": "Home",
+    "bookings": "Bookings",
+    "schedule": "Schedule",
+    "income": "Income",
+    "profile": "Profile"
+  },
+  "home": {
+    "greetingMorning": "Good morning",
+    "greetingAfternoon": "Good afternoon",
+    "greetingEvening": "Good evening",
+    "pendingApproval": "Pending approval",
+    "newCount": "{{count}} new",
+    "upcomingToday": "Upcoming today",
+    "stats": {
+      "todaysSessions": "Today's sessions",
+      "thisWeek": "This week",
+      "pending": "Pending"
+    }
+  },
+  "income": {
+    "title": "Income",
+    "vsLastMonth": "vs last month",
+    "withdraw": "Withdraw",
+    "earnings6m": "Earnings (6 months)",
+    "transactions": "Transactions",
+    "stats": {
+      "pendingPayout": "Pending payout",
+      "sessionsDone": "Sessions done",
+      "avgPerSession": "Avg per session"
+    },
+    "filter": {
+      "All": "All",
+      "Earnings": "Earnings",
+      "Payouts": "Payouts"
+    }
+  },
+  "schedule": {
+    "title": "Schedule",
+    "week": "Week",
+    "month": "Month",
+    "noSessions": "No sessions on this day",
+    "break": "Break"
+  },
+  "workingHours": {
+    "title": "Working hours",
+    "subtitle": "Set your weekly availability",
+    "unavailable": "Unavailable",
+    "selectTime": "Select time",
+    "addRange": "+ Add range",
+    "days": {
+      "mon": "Monday",
+      "tue": "Tuesday",
+      "wed": "Wednesday",
+      "thu": "Thursday",
+      "fri": "Friday",
+      "sat": "Saturday",
+      "sun": "Sunday"
+    }
+  },
+  "bookings": {
+    "title": "Bookings",
+    "status": {
+      "Pending": "Pending",
+      "Upcoming": "Upcoming",
+      "Past": "Past"
+    },
+    "empty": "No {{status}} bookings"
+  },
+  "profile": {
+    "title": "Profile",
+    "verifiedTutor": "Verified tutor",
+    "edit": "Edit",
+    "appearance": "Appearance",
+    "menu": {
+      "mySubjects": "My subjects",
+      "mySubjectsSub": "Mathematics, Physics, Chemistry",
+      "requestNewSubject": "Request new subject",
+      "requestNewSubjectSub": "Add a subject to your profile",
+      "workingHours": "Working hours",
+      "workingHoursSub": "Mon–Sat, 9 AM – 6 PM",
+      "payoutSettings": "Payout settings",
+      "statements": "Statements",
+      "statementsSub": "Download monthly reports",
+      "helpSupport": "Help & support",
+      "helpSupportSub": "FAQs and contact us"
+    }
+  }
+}

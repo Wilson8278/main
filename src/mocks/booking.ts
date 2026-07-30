@@ -1,0 +1,81 @@
+import { Booking, BookingStatus } from '../types/booking';
+
+export const bookingTabs: BookingStatus[] = ['Pending', 'Upcoming', 'Past'];
+
+export const bookings: Booking[] = [
+  // Pending
+  {
+    id: 'b1',
+    initials: 'AZ',
+    avatarBg: '#0E7C66',
+    avatarFg: '#FFFFFF',
+    name: 'Amirah Zulaikha',
+    datetime: 'Thu, 24 Jul · 4:00 – 5:30 PM',
+    subject: 'Mathematics',
+    mode: 'Online',
+    price: 'RM 90',
+    status: 'Pending',
+  },
+  {
+    id: 'b2',
+    initials: 'MT',
+    avatarBg: '#D9A441',
+    avatarFg: '#3A2A00',
+    name: 'Marcus Tan',
+    datetime: 'Fri, 25 Jul · 2:00 – 3:30 PM',
+    subject: 'Physics',
+    mode: 'Home visit',
+    price: 'RM 100',
+    status: 'Pending',
+  },
+  // Upcoming
+  {
+    id: 'b3',
+    initials: 'DL',
+    avatarBg: '#3B7DD8',
+    avatarFg: '#FFFFFF',
+    name: 'Daniel Lim',
+    datetime: 'Sat, 26 Jul · 11:00 AM – 12:30 PM',
+    subject: 'Add Maths',
+    mode: 'Online',
+    price: 'RM 90',
+    status: 'Upcoming',
+  },
+  {
+    id: 'b4',
+    initials: 'NA',
+    avatarBg: '#12996A',
+    avatarFg: '#FFFFFF',
+    name: 'Nurul Atiqah',
+    datetime: 'Sun, 27 Jul · 2:30 – 4:00 PM',
+    subject: 'English',
+    mode: 'Home visit',
+    price: 'RM 110',
+    status: 'Upcoming',
+  },
+  // Past
+  {
+    id: 'b5',
+    initials: 'YW',
+    avatarBg: '#7C3AED',
+    avatarFg: '#FFFFFF',
+    name: 'Yong Wei Chen',
+    datetime: 'Mon, 21 Jul · 5:00 – 6:30 PM',
+    subject: 'Biology',
+    mode: 'Online',
+    price: 'RM 90',
+    status: 'Past',
+  },
+  {
+    id: 'b6',
+    initials: 'FI',
+    avatarBg: '#D9435A',
+    avatarFg: '#FFFFFF',
+    name: 'Farah Iman',
+    datetime: 'Sun, 20 Jul · 3:00 – 4:30 PM',
+    subject: 'Chemistry',
+    mode: 'Home visit',
+    price: 'RM 100',
+    status: 'Past',
+  },
+];
